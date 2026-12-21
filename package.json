@@ -13,7 +13,7 @@
     "lint": "eslint --fix ./src"
   },
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "bcrypt": "^5.1.0",
     "body-parser": "^1.20.2",
